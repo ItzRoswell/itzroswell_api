@@ -1,0 +1,29 @@
+{
+  "name": "itzroswell_api",
+  "version": "1.0.0",
+  "description": "The API Resource for the ItzRoswell Community Website Portal",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm run clearbuild && npm run typecheck && node build/build-bundle.js",
+    "clearbuild": "rimraf ../files",
+    "typecheck": "tsc --noEmit -p server/tsconfig.json",
+    "watch": "npm run clearbuild && cross-env IS_WATCH_MODE=1 node build/build-bundle.js"
+  },
+  "author": "ItzRoswell",
+  "license": "MIT",
+  "devDependencies": {
+    "@citizenfx/server": "2.0.29199-1",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.2",
+    "cross-env": "^10.1.0",
+    "esbuild": "^0.28.0",
+    "rimraf": "^6.1.3",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0"
+  }
+}
